@@ -1,2 +1,2 @@
 # ThurClass
-This is my first git prac
+This is my first git pracitice
